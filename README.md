@@ -119,8 +119,21 @@ The main objective is to explore deep learning techniques for image classificati
 
 Bird Species Classification Project
 
+
 ## Application Screenshots
 
-### Home Page
+### 1. Home Page
 
 ![Bird Species Classification - Home Page](screenshots/home.png)
+
+### 2. Image Upload
+
+![Image Upload](screenshots/upload.png)
+
+### 3. Prediction Result
+
+![Prediction Result](screenshots/prediction.png)
+
+### 4. Project Interface
+
+![Project Interface](screenshots/project_interface.png)
