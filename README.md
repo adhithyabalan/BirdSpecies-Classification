@@ -118,3 +118,9 @@ The main objective is to explore deep learning techniques for image classificati
 **Adhithyabalan**
 
 Bird Species Classification Project
+
+## Application Screenshots
+
+### Home Page
+
+![Bird Species Classification - Home Page](screenshots/home.png)
