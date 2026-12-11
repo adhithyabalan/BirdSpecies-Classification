@@ -271,23 +271,8 @@ def load_model():
 
 @st.cache_data
 def load_class_names():
-
-    if CLASS_NAMES_PATH.exists():
-        with open(CLASS_NAMES_PATH, "r") as file:
-            names = json.load(file)
-
-        return names
-
-    if TRAIN_DIR.exists():
-        return sorted([
-            folder.name
-            for folder in TRAIN_DIR.iterdir()
-            if folder.is_dir()
-        ])
-
-    raise FileNotFoundError(
-        "Class names file or training folder not found."
-    )
+    with open(CLASS_NAMES_PATH, "r", encoding="utf-8") as file:
+        return json.load(file)
 
 
 try:
