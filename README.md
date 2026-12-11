@@ -2,9 +2,7 @@
 
 An image-based bird species classification system developed using **Python, TensorFlow, MobileNetV2 and Streamlit**.
 
-## Live Application
 
-[![Open App](https://img.shields.io/badge/Streamlit-Live%20Demo-FF4B4B?logo=streamlit&logoColor=white)]((https://birdspecies-classification-eifs8y28zndisjjsqv6mwi.streamlit.app/))
 
 **Try the application:** Upload a bird image and get its predicted species with a confidence score.
 
